@@ -270,12 +270,12 @@ summary{cursor:pointer}
 .g2,.gcontact,.ghero{grid-template-columns:minmax(0,1fr);gap:48px}
 .g3{grid-template-columns:minmax(0,1fr)}
 .g4{grid-template-columns:repeat(2,minmax(0,1fr))}
-.navlinks{display:none}
+.navlinks{display:none !important}
 .menubtn{display:inline-flex}
 .h1{font-size:46px}
 .h2{font-size:34px}
 .rev{order:-1}
-.hidesm{display:none}
+.hidesm{display:none !important}
 .stage{height:auto;display:flex;flex-direction:column;gap:16px}
 .ca,.cb,.cc{position:static;width:auto}
 }
