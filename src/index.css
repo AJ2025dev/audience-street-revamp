@@ -192,9 +192,49 @@ All colors MUST be HSL.
   }
 }
 
-/* Plum & Amber home page (ported from the design file) */
+/* Uploaded design layout with Midnight & Coral preview tokens */
 @layer components {
-.pa a{color:#6D3FD1}.pa a:hover{color:#5328AE}
+.pa {
+  --pa-link: 17.473 88.350% 40.392%;
+  --pa-link-hover: 15.000 79.070% 33.725%;
+  --pa-inverse-surface: 223.636 35.484% 12.157%;
+  --pa-ink: 222.222 38.028% 13.922%;
+  --pa-focus: 9.310 79.091% 56.863%;
+  --pa-inverse-label: 13.421 100.000% 85.098%;
+  --pa-inverse-label-border: 13.421 100.000% 85.098%;
+  --pa-action: 11.928 100.000% 67.451%;
+  --pa-highlight: 13.228 100.000% 75.098%;
+  --pa-inverse-muted: 222.857 21.212% 80.588%;
+  --pa-action-ink: 15.385 86.667% 8.824%;
+  --pa-media-marker: 228.595 85.816% 72.353%;
+  --pa-media-primary: 232.138 58.704% 48.431%;
+  --pa-media-tint: 227.368 70.370% 94.706%;
+  --pa-media-ink: 232.373 62.105% 37.255%;
+  --pa-media-light: 228.000 71.429% 97.255%;
+  --pa-lead-tint: 17.500 85.714% 94.510%;
+  --pa-inverse-subtle: 223.448 14.286% 60.196%;
+  --pa-lead-surface: 17.647 80.952% 91.765%;
+  --pa-lead-connector: 15.882 77.273% 74.118%;
+  --pa-media-surface: 225.882 51.515% 93.529%;
+  --pa-media-chart: 229.024 68.333% 76.471%;
+  --pa-media-chart-muted: 228.571 67.742% 87.843%;
+  --pa-lead-shadow: 19.615 74.286% 27.451%;
+  --pa-lead-border: 16.552 69.048% 83.529%;
+  --pa-lead-toolbar: 18.000 100.000% 98.039%;
+  --pa-lead-divider: 17.143 60.870% 90.980%;
+  --pa-lead-dot: 18.000 50.000% 84.314%;
+  --pa-lead-caption: 15.000 35.556% 35.294%;
+  --pa-lead-chip-shadow: 19.615 74.286% 27.451%;
+  --pa-media-shadow: 232.373 62.105% 37.255%;
+  --pa-media-border: 227.586 49.153% 88.431%;
+  --pa-media-chart-strong: 229.744 65.363% 64.902%;
+  --pa-media-play-shadow: 232.373 62.105% 37.255%;
+  --pa-media-chip-shadow: 232.373 62.105% 37.255%;
+  --pa-action-tint: 11.928 100.000% 67.451%;
+  --pa-media-icon-tint: 228.595 85.816% 72.353%;
+  --pa-media-icon: 229.032 85.321% 78.627%;
+}
+.pa a{color:hsl(var(--pa-link))}.pa a:hover{color:hsl(var(--pa-link-hover))}
 .wrap{max-width:1240px;margin:0 auto;padding-left:32px;padding-right:32px;box-sizing:border-box;width:100%}
 .g2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:72px;align-items:center}
 .ghero{display:grid;grid-template-columns:minmax(0,11fr) minmax(0,12fr);gap:56px;align-items:center}
@@ -219,11 +259,11 @@ All colors MUST be HSL.
 .pulse{animation:pulse 2.4s ease-in-out infinite}
 @keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-7px)}}
 @keyframes pulse{0%,100%{opacity:1}50%{opacity:.35}}
-.gridbg{background-color:#1C1433;background-image:linear-gradient(rgba(255,255,255,.05) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.05) 1px,transparent 1px);background-size:56px 56px}
-.field{width:100%;box-sizing:border-box;min-height:48px;padding:12px 14px;border:1px solid #C9D6DE;border-radius:8px;font:inherit;font-size:16px;color:#1E1838;background:#FFFFFF}
-.field:focus{outline:2px solid #6D3FD1;outline-offset:1px;border-color:#6D3FD1}
-.btn:focus-visible,a:focus-visible,summary:focus-visible,button:focus-visible{outline:2px solid #E0A21E;outline-offset:3px}
-.pa .navlink{color:#1E1838;text-decoration:none}.pa .navlink:hover{color:#6D3FD1}
+.gridbg{background-color:hsl(var(--pa-inverse-surface));background-image:linear-gradient(rgba(255,255,255,.05) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.05) 1px,transparent 1px);background-size:56px 56px}
+.field{width:100%;box-sizing:border-box;min-height:48px;padding:12px 14px;border:1px solid #C9D6DE;border-radius:8px;font:inherit;font-size:16px;color:hsl(var(--pa-ink));background:#FFFFFF}
+.field:focus{outline:2px solid hsl(var(--pa-link));outline-offset:1px;border-color:hsl(var(--pa-link))}
+.btn:focus-visible,a:focus-visible,summary:focus-visible,button:focus-visible{outline:2px solid hsl(var(--pa-focus));outline-offset:3px}
+.pa .navlink{color:hsl(var(--pa-ink));text-decoration:none}.pa .navlink:hover{color:hsl(var(--pa-link))}
 .cardlink{transition:border-color .2s ease,transform .2s ease,box-shadow .2s ease}.cardlink:hover{border-color:#9FB3C0;transform:translateY(-3px);box-shadow:0 20px 40px -28px rgba(15,42,61,.35)}
 summary{cursor:pointer}
 @media (max-width:1040px){
