@@ -192,6 +192,63 @@ All colors MUST be HSL.
   }
 }
 
+/* Plum & Amber home page (ported from the design file) */
+@layer components {
+.pa a{color:#6D3FD1}.pa a:hover{color:#5328AE}
+.wrap{max-width:1240px;margin:0 auto;padding-left:32px;padding-right:32px;box-sizing:border-box;width:100%}
+.g2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:72px;align-items:center}
+.ghero{display:grid;grid-template-columns:minmax(0,11fr) minmax(0,12fr);gap:56px;align-items:center}
+.g3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px}
+.g4{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px}
+.gfeat{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.gform{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.gcontact{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:56px;align-items:stretch}
+.h1{font-size:62px;line-height:1.03}
+.h2{font-size:42px;line-height:1.08}
+.menubtn{display:none}
+.rev{order:0}
+.stage{position:relative;height:580px}
+.ca{position:absolute;left:0;top:10px;width:68%}
+.cb{position:absolute;right:0;top:120px;width:52%}
+.cc{position:absolute;left:6%;bottom:0;width:60%}
+.chipa{position:absolute;left:-18px;top:36px}
+.chipb{position:absolute;right:-14px;bottom:44px}
+.f1{animation:float 7s ease-in-out infinite}
+.f2{animation:float 8s ease-in-out infinite;animation-delay:-3s}
+.f3{animation:float 9s ease-in-out infinite;animation-delay:-5s}
+.pulse{animation:pulse 2.4s ease-in-out infinite}
+@keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-7px)}}
+@keyframes pulse{0%,100%{opacity:1}50%{opacity:.35}}
+.gridbg{background-color:#1C1433;background-image:linear-gradient(rgba(255,255,255,.05) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.05) 1px,transparent 1px);background-size:56px 56px}
+.field{width:100%;box-sizing:border-box;min-height:48px;padding:12px 14px;border:1px solid #C9D6DE;border-radius:8px;font:inherit;font-size:16px;color:#1E1838;background:#FFFFFF}
+.field:focus{outline:2px solid #6D3FD1;outline-offset:1px;border-color:#6D3FD1}
+.btn:focus-visible,a:focus-visible,summary:focus-visible,button:focus-visible{outline:2px solid #E0A21E;outline-offset:3px}
+.pa .navlink{color:#1E1838;text-decoration:none}.pa .navlink:hover{color:#6D3FD1}
+.cardlink{transition:border-color .2s ease,transform .2s ease,box-shadow .2s ease}.cardlink:hover{border-color:#9FB3C0;transform:translateY(-3px);box-shadow:0 20px 40px -28px rgba(15,42,61,.35)}
+summary{cursor:pointer}
+@media (max-width:1040px){
+.g2,.gcontact,.ghero{grid-template-columns:minmax(0,1fr);gap:48px}
+.g3{grid-template-columns:minmax(0,1fr)}
+.g4{grid-template-columns:repeat(2,minmax(0,1fr))}
+.navlinks{display:none}
+.menubtn{display:inline-flex}
+.h1{font-size:46px}
+.h2{font-size:34px}
+.rev{order:-1}
+.hidesm{display:none}
+.stage{height:auto;display:flex;flex-direction:column;gap:16px}
+.ca,.cb,.cc{position:static;width:auto}
+}
+@media (max-width:620px){
+.wrap{padding-left:20px;padding-right:20px}
+.g4,.gform,.gfeat{grid-template-columns:minmax(0,1fr)}
+.h1{font-size:38px}
+.h2{font-size:29px}
+.ctas{flex-direction:column;align-items:stretch}
+}
+@media (prefers-reduced-motion: reduce){html{scroll-behavior:auto}.f1,.f2,.f3,.pulse{animation:none}.cardlink{transition:none}}
+}
+
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
   *, *::before, *::after {
