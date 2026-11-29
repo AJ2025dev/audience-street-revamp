@@ -192,47 +192,47 @@ All colors MUST be HSL.
   }
 }
 
-/* Uploaded design layout with Midnight & Coral preview tokens */
+/* Uploaded design layout with Graphite & Electric Blue preview tokens */
 @layer components {
 .pa {
-  --pa-link: 17.473 88.350% 40.392%;
-  --pa-link-hover: 15.000 79.070% 33.725%;
-  --pa-inverse-surface: 223.636 35.484% 12.157%;
-  --pa-ink: 222.222 38.028% 13.922%;
-  --pa-focus: 9.310 79.091% 56.863%;
-  --pa-inverse-label: 13.421 100.000% 85.098%;
-  --pa-inverse-label-border: 13.421 100.000% 85.098%;
-  --pa-action: 11.928 100.000% 67.451%;
-  --pa-highlight: 13.228 100.000% 75.098%;
-  --pa-inverse-muted: 222.857 21.212% 80.588%;
-  --pa-action-ink: 15.385 86.667% 8.824%;
-  --pa-media-marker: 228.595 85.816% 72.353%;
-  --pa-media-primary: 232.138 58.704% 48.431%;
-  --pa-media-tint: 227.368 70.370% 94.706%;
-  --pa-media-ink: 232.373 62.105% 37.255%;
-  --pa-media-light: 228.000 71.429% 97.255%;
-  --pa-lead-tint: 17.500 85.714% 94.510%;
-  --pa-inverse-subtle: 223.448 14.286% 60.196%;
-  --pa-lead-surface: 17.647 80.952% 91.765%;
-  --pa-lead-connector: 15.882 77.273% 74.118%;
-  --pa-media-surface: 225.882 51.515% 93.529%;
-  --pa-media-chart: 229.024 68.333% 76.471%;
-  --pa-media-chart-muted: 228.571 67.742% 87.843%;
-  --pa-lead-shadow: 19.615 74.286% 27.451%;
-  --pa-lead-border: 16.552 69.048% 83.529%;
-  --pa-lead-toolbar: 18.000 100.000% 98.039%;
-  --pa-lead-divider: 17.143 60.870% 90.980%;
-  --pa-lead-dot: 18.000 50.000% 84.314%;
-  --pa-lead-caption: 15.000 35.556% 35.294%;
-  --pa-lead-chip-shadow: 19.615 74.286% 27.451%;
-  --pa-media-shadow: 232.373 62.105% 37.255%;
-  --pa-media-border: 227.586 49.153% 88.431%;
-  --pa-media-chart-strong: 229.744 65.363% 64.902%;
-  --pa-media-play-shadow: 232.373 62.105% 37.255%;
-  --pa-media-chip-shadow: 232.373 62.105% 37.255%;
-  --pa-action-tint: 11.928 100.000% 67.451%;
-  --pa-media-icon-tint: 228.595 85.816% 72.353%;
-  --pa-media-icon: 229.032 85.321% 78.627%;
+  --pa-link: 225.882 81.659% 55.098%;
+  --pa-link-hover: 226.275 71.163% 42.157%;
+  --pa-inverse-surface: 222.857 21.212% 6.471%;
+  --pa-ink: 222.857 17.073% 8.039%;
+  --pa-focus: 225.773 100.000% 61.961%;
+  --pa-inverse-label: 222.090 100.000% 86.863%;
+  --pa-inverse-label-border: 222.090 100.000% 86.863%;
+  --pa-action: 222.073 100.000% 67.843%;
+  --pa-highlight: 221.579 100.000% 77.647%;
+  --pa-inverse-muted: 222.857 13.462% 79.608%;
+  --pa-action-ink: 221.311 100.000% 11.961%;
+  --pa-media-marker: 167.907 67.539% 62.549%;
+  --pa-media-primary: 170.811 83.459% 26.078%;
+  --pa-media-tint: 168.000 36.585% 91.961%;
+  --pa-media-ink: 170.370 83.505% 19.020%;
+  --pa-media-light: 165.000 44.444% 96.471%;
+  --pa-lead-tint: 223.636 91.667% 95.294%;
+  --pa-inverse-subtle: 223.636 10.377% 58.431%;
+  --pa-lead-surface: 224.444 87.097% 93.922%;
+  --pa-lead-connector: 224.694 83.051% 76.863%;
+  --pa-media-surface: 183.158 38.776% 90.392%;
+  --pa-media-chart: 168.800 40.107% 63.333%;
+  --pa-media-chart-muted: 168.333 39.130% 81.961%;
+  --pa-lead-shadow: 226.275 71.163% 42.157%;
+  --pa-lead-border: 224.082 83.051% 88.431%;
+  --pa-lead-toolbar: 226.667 100.000% 98.235%;
+  --pa-lead-divider: 225.000 77.778% 92.941%;
+  --pa-lead-dot: 225.000 66.667% 88.235%;
+  --pa-lead-caption: 224.211 28.934% 38.627%;
+  --pa-lead-chip-shadow: 226.275 71.163% 42.157%;
+  --pa-media-shadow: 170.370 83.505% 19.020%;
+  --pa-media-border: 182.222 31.034% 82.941%;
+  --pa-media-chart-strong: 169.811 45.690% 45.490%;
+  --pa-media-play-shadow: 170.370 83.505% 19.020%;
+  --pa-media-chip-shadow: 170.370 83.505% 19.020%;
+  --pa-action-tint: 222.073 100.000% 67.843%;
+  --pa-media-icon-tint: 167.907 67.539% 62.549%;
+  --pa-media-icon: 168.000 64.103% 69.412%;
 }
 .pa a{color:hsl(var(--pa-link))}.pa a:hover{color:hsl(var(--pa-link-hover))}
 .wrap{max-width:1240px;margin:0 auto;padding-left:32px;padding-right:32px;box-sizing:border-box;width:100%}
