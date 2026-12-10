@@ -1,5 +1,5 @@
 import { Mail, Phone, MapPin, Linkedin, Twitter, Instagram } from "lucide-react";
-import tasLogo from "@/assets/tas-logo.png";
+const tasLogo = "/assets/tas-logo.png";
 
 const Footer = () => {
   const footerLinks = {

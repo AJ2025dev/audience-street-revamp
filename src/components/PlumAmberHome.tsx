@@ -1,6 +1,6 @@
 import { useState } from "react";
 import { Link } from "react-router-dom";
-import tasLogo from "@/assets/tas-logo.png";
+const tasLogo = "/assets/tas-logo.png";
 
 const interestLabels: Record<string, string> = {
   leadpath: "Leadpath",
